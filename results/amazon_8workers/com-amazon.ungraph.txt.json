@@ -1,0 +1,17 @@
+{
+  "graph": "com-amazon.ungraph.txt",
+  "n": 334863,
+  "m": 925872,
+  "seq_time": 10.266561700031161,
+  "par_time": 12.946096900035627,
+  "seq_weight": 83153.23425,
+  "par_weight": 83153.23424999867,
+  "workers": 8,
+  "weights_match": true,
+  "sys_info": {
+    "cpu_count_logical": 8,
+    "cpu_count_physical": 4,
+    "memory_total_gb": 7.73
+  },
+  "timestamp": "2025-12-06T13:38:38"
+}
